@@ -1,3 +1,37 @@
+Problem statement- 
+Challenge 3 – Smart Rann of Kutch Eco-Tourism & Carrying Capacity Planner
+
+Domain: Tourism
+
+The Challenge
+
+The Rann Utsav and Kutch region attract heavy seasonal tourist inflow, straining fragile
+
+desert ecology, local water resources, and infrastructure, while visitors lack guidance on
+
+sustainable and lesser-known eco-tourism alternatives.
+
+Objective
+
+Build Agentic AI solutions that manage tourist load, recommend sustainable travel
+
+itineraries, and protect ecologically sensitive zones in Kutch and surrounding regions.
+
+Suggested AI Agents
+
+• Tourist Load Forecasting Agent
+
+• Sustainable Itinerary Recommendation Agent
+
+• Ecological Carrying Capacity Agent
+
+• Local Artisan & Community Linkage Agent
+
+• Tourism Impact Dashboard Agent
+
+Technology to be used – IBM Bob + IBM Granite LLM + IBM cloud
+
+
 [README.md](https://github.com/user-attachments/files/31300550/README.md)
 
 # RannSmart AI
